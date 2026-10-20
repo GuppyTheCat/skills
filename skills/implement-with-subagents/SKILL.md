@@ -12,6 +12,12 @@ description: >-
 
 Read and follow the `subagent-driven-development` skill for the plan the user attached or named. That skill owns task briefs, reviews, the progress ledger, and commits.
 
+## Plan shape
+
+The plan uses `### Task N:` headings, the shape [`writing-plans`](file:///home/guppy/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/skills/writing-plans/SKILL.md) and `task-brief` share. When `task-brief` finds no `Task N` heading, rewrite the plan into that shape before the first dispatch.
+
+A locked example and a prose rule that disagree stop the run. Ask which one governs.
+
 ## Model
 
 The default `model` for every subagent is `inherit`: implementer, reviewer, fixer, and any subagent a task spawns.
