@@ -31,3 +31,9 @@ When the user assigns different models to different roles or tasks, use each ass
 ## Done
 
 Every task in the plan is complete under `subagent-driven-development`, and every dispatch in this run used the model from the Model section.
+
+## Recovery
+
+An implementer commits the green task before taking any screenshot. A missing screenshot costs a picture in the report, and the committed work stays.
+
+When an implementer ends in error or is stopped, and `git status` shows the task diff and the repo's test command is green, the parent commits that diff, writes the report with the screenshots that exist, and dispatches the reviewer.
