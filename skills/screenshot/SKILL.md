@@ -21,7 +21,7 @@ The Cursor IDE browser's capture calls (`browser_take_screenshot`, and `browser_
    ```
 
    Read the app's login handler for the endpoint and body. Use the same host in the login and the capture URL, since `127.0.0.1` and `localhost` keep separate cookies. Done when the jar holds a cookie for that host.
-3. **Capture** one PNG per screen:
+3. **Capture** one PNG per screen, running the script outside the shell sandbox (in Cursor, `required_permissions: ["all"]`), since inside it Chromium aborts and `localhost` is unreachable:
 
    ```bash
    node <this skill>/scripts/screenshot.mjs <url> <out.png> --size 430x932 --cookie-jar /tmp/screenshot-jar
@@ -35,6 +35,7 @@ The Cursor IDE browser's capture calls (`browser_take_screenshot`, and `browser_
 
 The stderr line names the step that failed. Change what that step depends on (URL, selector, `--eval` code, cookie jar) before the next run, because an unchanged rerun fails the same way.
 
+- Exit 77, `inside the Cursor sandbox`: rerun the same command outside the sandbox.
 - `timed out … waiting for network requests to finish`: the page holds a request open (polling, server-sent events). Pass `--idle 0 --wait-for '<selector>'`.
 - `timed out … waiting for <selector>`: the element never appeared. Capture without `--wait-for` and read that PNG to see what rendered instead.
 - `no cookies for <host>`: the login failed or used the other host. Check the `curl` status code.

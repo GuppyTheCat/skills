@@ -43,7 +43,17 @@ if (opts.help || positionals.length !== 2) {
 const [url, outArg] = positionals
 const out = resolve(outArg)
 const [width, height] = opts.size.split('x').map(Number)
-if (!width || !height) fail(`bad --size ${opts.size}, expected WxH`)
+if (!width || !height) {
+  console.error(`screenshot: bad --size ${opts.size}, expected WxH`)
+  process.exit(64)
+}
+if (process.env.CURSOR_SANDBOX) {
+  console.error(
+    'screenshot: inside the Cursor sandbox Chromium aborts and localhost is unreachable; ' +
+      'rerun this command outside the sandbox (required_permissions: ["all"])',
+  )
+  process.exit(77)
+}
 
 let step = 'starting the browser'
 let browser
@@ -92,7 +102,7 @@ function launch() {
     ],
     { stdio: ['ignore', 'ignore', 'pipe'] },
   )
-  browser.on('exit', (code) => fail(`browser exited early with code ${code}`))
+  browser.on('exit', (code, signal) => fail(`browser exited early with ${signal ?? `code ${code}`}`))
   return new Promise((done) => {
     let log = ''
     browser.stderr.on('data', (chunk) => {
