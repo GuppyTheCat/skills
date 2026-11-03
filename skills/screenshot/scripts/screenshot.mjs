@@ -72,8 +72,30 @@ function fail(message, code = 1) {
 
 function cleanup() {
   clearTimeout(deadline)
-  browser?.kill('SIGKILL')
+  if (browser?.pid) killGroup(browser.pid)
   rmSync(profile, { recursive: true, force: true })
+}
+
+// Chromium's renderer and zygote outlive the main process and recreate the profile, so kill the whole session and wait for it.
+function killGroup(pid) {
+  const tick = new Int32Array(new SharedArrayBuffer(4))
+  for (let attempt = 0; attempt < 40; attempt++) {
+    try {
+      process.kill(-pid, 'SIGKILL')
+    } catch {
+      return
+    }
+    if (sessionStates(pid).every((state) => state.startsWith('Z'))) return
+    Atomics.wait(tick, 0, 0, 50)
+  }
+}
+
+function sessionStates(sid) {
+  try {
+    return execFileSync('ps', ['-o', 'stat=', '-s', String(sid)], { encoding: 'utf8' }).match(/\S+/g) ?? []
+  } catch {
+    return []
+  }
 }
 
 function findBrowser() {
@@ -100,7 +122,7 @@ function launch() {
       `--user-data-dir=${profile}`,
       'about:blank',
     ],
-    { stdio: ['ignore', 'ignore', 'pipe'] },
+    { detached: true, stdio: ['ignore', 'ignore', 'pipe'] },
   )
   browser.on('exit', (code, signal) => fail(`browser exited early with ${signal ?? `code ${code}`}`))
   return new Promise((done) => {
