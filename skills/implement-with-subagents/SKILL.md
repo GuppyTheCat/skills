@@ -1,11 +1,9 @@
 ---
 name: implement-with-subagents
 description: >-
-  Execute a written implementation plan by dispatching one subagent per task,
-  running independent tasks in parallel. Subagents inherit the session model
-  unless the user assigns another model or models. Use when the user says implement with subagents, same model,
-  inherit model, inherited model, or names a model for subagents, or runs
-  /implement-with-subagents.
+  Implement a plan with subagents. Use when the user says implement with
+  subagents, same model, inherit model, inherited model, names a model for
+  subagents, or runs /implement-with-subagents.
 ---
 
 # Implement with subagents
@@ -14,7 +12,7 @@ Read and follow the `subagent-driven-development` skill for the plan the user at
 
 ## Plan shape
 
-The plan uses `### Task N:` headings, the shape [`writing-plans`](file:///home/guppy/.cursor/plugins/cache/cursor-public/superpowers/d884ae04edebef577e82ff7c4e143debd0bbec99/skills/writing-plans/SKILL.md) and `task-brief` share. When `task-brief` finds no `Task N` heading, rewrite the plan into that shape before the first dispatch.
+The plan uses `### Task N:` headings, the shape `writing-plans` and `task-brief` share. When `task-brief` finds no `Task N` heading, rewrite the plan into that shape before the first dispatch.
 
 A locked example and a prose rule that disagree stop the run. Ask which one governs.
 
