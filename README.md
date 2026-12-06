@@ -10,7 +10,7 @@ Layout: `skills/<name>/SKILL.md`.
 - **telegram-bots** — Telegram bots. Use when creating a Telegram bot or a grammY bot.
 - **russian-prose** — Natural Russian prose. Use when writing, editing or reviewing any Russian text in any repository: notes, replies, README, commits, PRs.
 - **screenshot** — Screenshots of web pages and app screens. Use when capturing a page as a PNG for a report, a review or a visual check, or comparing a UI with a reference.
-- **implement-with-subagents** — Implement a plan with subagents. Use when the user says implement with subagents, same model, inherit model, inherited model, names a model for subagents, or runs /implement-with-subagents.
+- **implement-with-subagents** — Implement a plan with subagents. Use when the user says implement with subagents, parallel or concurrent subagents, same model, inherit model, inherited model, names a model for subagents, or runs /implement-with-subagents.
 - **nuxt-4** — Nuxt 4 / Nitro 2: use when hooks clash with h3 v2, useFetch ignores plugins, test tsc drops files or h3, .nuxt EACCES, or useRuntimeConfig is stale.
 - **compose-dev** — Docker Compose dev: use when bind mounts block rm or git worktree remove, ports hang, DNS fails EAI_AGAIN, or tests need a second Postgres DB.
 - **vitest-postgres** — Vitest 5 shared Postgres: use when DB tests race or fail under vi.mock('pg'), or frontend/unit projects run Postgres setupFiles or globalSetup.

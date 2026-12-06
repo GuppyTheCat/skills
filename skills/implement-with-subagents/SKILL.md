@@ -2,8 +2,9 @@
 name: implement-with-subagents
 description: >-
   Implement a plan with subagents. Use when the user says implement with
-  subagents, same model, inherit model, inherited model, names a model for
-  subagents, or runs /implement-with-subagents.
+  subagents, parallel or concurrent subagents, same model, inherit model,
+  inherited model, names a model for subagents, or runs
+  /implement-with-subagents.
 ---
 
 # Implement with subagents
@@ -26,7 +27,9 @@ When the user assigns different models to different roles or tasks, use each ass
 
 "Same model", "inherit model", and "inherited model" mean `inherit`.
 
-## Parallel batches
+## Concurrency
+
+Dispatch subagents concurrently whenever possible: send every dispatch that does not depend on another pending dispatch in one message. A dispatch waits only for a named reason: it consumes another's output, touches the same files, or shares mutable runtime. This applies to every role: implementers, reviewers, fixers, and any helper subagent a task spawns for exploration, research, or verification.
 
 This section replaces the `subagent-driven-development` red flag against parallel implementers. Run tasks in parallel whenever they are **disjoint**:
 
@@ -46,7 +49,7 @@ Reviewers only read their package files, so reviews always run in parallel.
 
 ## Done
 
-Every task in the plan is complete under `subagent-driven-development`, every dispatch in this run used the model from the Model section, and every batch held only disjoint tasks.
+Every task in the plan is complete under `subagent-driven-development`, every dispatch in this run used the model from the Model section, every group of independent dispatches went out in one message, and every batch held only disjoint tasks.
 
 ## Recovery
 
