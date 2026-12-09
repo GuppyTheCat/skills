@@ -23,8 +23,9 @@ Look each item up while applying it. Record the result in the project.
 - **uv.** The package manager. Follow https://docs.astral.sh/uv/guides/projects/ for a new project, including where a project records its Python version. The uv lockfile is the project's lockfile.
 - **ty.** The type checker, as a dev dependency. Follow https://docs.astral.sh/ty/installation/ for adding it to the project (`uv add --dev ty`). Check with `uv run ty check`.
 - **Ruff.** Lint and format, as a dev dependency. Follow https://docs.astral.sh/ruff/installation/ for adding it to the project (`uv add --dev ruff`). Check with `uv run ruff check` and format with `uv run ruff format`.
+- **pytest.** Tests and coverage, as dev dependencies. Follow the configuration reference in `python-tests` for the `pyproject.toml` blocks and the dev dependency list. Add one test so the suite is not empty: pytest fails when it collects no tests.
 
-Done when `uv sync`, `uv run ty check`, `uv run ruff check` and `uv run ruff format --check` succeed.
+Done when `uv sync`, `uv run ty check`, `uv run ruff check`, `uv run ruff format --check` and `uv run pytest` succeed.
 
 ## Docker
 
