@@ -9,6 +9,7 @@ Layout: `skills/<name>/SKILL.md`.
 - **new-project** — New projects. Use when creating a project or repository in any language.
 - **node-defaults** — Node defaults. Use when new-project picks Node or TypeScript, or when the user asks to align a repo to those defaults.
 - **python-defaults** — Python defaults. Use when new-project picks Python, or when the user asks to align a repo to those defaults.
+- **python-code** — Python code: use when writing or editing Python modules or imports, or running tests, lint or dependency commands in a uv project.
 - **telegram-bots** — Telegram bots. Use when creating a Telegram bot or a grammY bot.
 - **russian-prose** — Natural Russian prose. Use when writing, editing or reviewing any Russian text in any repository: notes, replies, README, commits, PRs.
 - **screenshot** — Screenshots of web pages and app screens. Use when capturing a page as a PNG for a report, a review or a visual check, or comparing a UI with a reference.
