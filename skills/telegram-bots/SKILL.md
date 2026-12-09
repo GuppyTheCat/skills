@@ -6,13 +6,15 @@ description: >-
 
 # Telegram bots
 
-A new bot project follows `node-defaults` before the sections below. Adding a bot to an existing repository keeps that repository's toolchain.
+A new bot project starts in `new-project`, with this skill as the caller and the runtime fixed to Node. Its **Caller** section sends you back here for the sections below, then you finish `new-project`. Adding a bot to an existing repository keeps that repository's toolchain.
 
 ## grammY
 
 Use grammY. Install it from the current grammY Node getting-started.
 
-Done when the bot process starts on that project's toolchain.
+Read the bot token from `TELEGRAM_BOT_TOKEN`. When it is missing or empty, exit with a non-zero status before the bot starts. Document the name in `.env.example`.
+
+Done when the bot process starts on that project's toolchain with a token set, and a missing token exits before startup.
 
 ## Proxy
 
