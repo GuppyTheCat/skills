@@ -2,35 +2,77 @@
 
 Personal agent skills.
 
-Layout: `skills/<name>/SKILL.md`.
-
 ## Skills
+
+### Project setup
 
 - **new-project** — New projects. Use when creating a project or repository in any language.
 - **node-defaults** — Node defaults. Use when new-project picks Node or TypeScript, or when the user asks to align a repo to those defaults.
 - **python-defaults** — Python defaults. Use when new-project picks Python, or when the user asks to align a repo to those defaults.
-- **python-code** — Python code: use when writing or editing Python modules or imports, or running tests, lint or dependency commands in a uv project.
-- **python-tests** — Python tests: use when writing or editing pytest tests, conftest.py, fixtures, test mocks or parametrize cases, or configuring pytest and coverage.
-- **telegram-bots** — Telegram bots. Use when creating a Telegram bot or a grammY bot.
-- **russian-prose** — Natural Russian prose. Use when writing, editing or reviewing any Russian text in any repository: notes, replies, README, commits, PRs.
-- **screenshot** — Screenshots of web pages and app screens. Use when capturing a page as a PNG for a report, a review or a visual check, or comparing a UI with a reference.
-- **implement-with-subagents** — Implement a plan with subagents. Use when the user says implement with subagents, parallel or concurrent subagents, same model, inherit model, inherited model, names a model for subagents, or runs /implement-with-subagents.
-- **nuxt-4** — Nuxt 4 / Nitro 2: use when hooks clash with h3 v2, useFetch ignores plugins, test tsc drops files or h3, .nuxt EACCES, or useRuntimeConfig is stale.
 - **docker** — Docker and Compose: use when writing or reviewing a Dockerfile, compose file or .dockerignore, or adding Docker to a project.
 - **compose-dev** — Docker Compose dev: use when bind mounts block rm or git worktree remove, published ports hang, or DNS fails with EAI_AGAIN.
+- **telegram-bots** — Telegram bots. Use when creating a Telegram bot or a grammY bot.
+
+### Python
+
+- **python-code** — Python code: use when writing or editing Python modules or imports, or running tests, lint or dependency commands in a uv project.
+- **python-tests** — Python tests: use when writing or editing pytest tests, conftest.py, fixtures, test mocks or parametrize cases, or configuring pytest and coverage.
+
+### Nuxt and Vitest
+
+- **nuxt-4** — Nuxt 4 / Nitro 2: use when hooks clash with h3 v2, useFetch ignores plugins, test tsc drops files or h3, .nuxt EACCES, or useRuntimeConfig is stale.
 - **vitest-postgres** — Vitest 5 shared Postgres: use when DB tests race or fail under vi.mock('pg'), or frontend/unit projects run Postgres setupFiles or globalSetup.
+
+### Writing
+
+- **russian-prose** — Natural Russian prose. Use when writing, editing or reviewing any Russian text in any repository: notes, replies, README, commits, PRs.
 - **skill-craft** — Skill authoring: use when writing a SKILL.md, fixing trigger misses or bad skill guidance, trimming skill descriptions, or validating a skills repo.
+
+### Agent workflow
+
+- **implement-with-subagents** — Implement a plan with subagents. Use when the user says implement with subagents, parallel or concurrent subagents, same model, inherit model, inherited model, names a model for subagents, or runs /implement-with-subagents.
+- **screenshot** — Screenshots of web pages and app screens. Use when capturing a page as a PNG for a report, a review or a visual check, or comparing a UI with a reference.
 
 ## Install
 
 All skills:
 
 ```bash
-npx skills add GuppyTheCat/skills
+npx skills add GuppyTheCat/skills --skill '*'
 ```
 
-One skill, project-local:
+One skill:
 
 ```bash
 npx skills add GuppyTheCat/skills --skill <name>
+```
+
+Add `-g` to install for your user instead of the current project.
+
+## Dependencies
+
+Some skills here tell the agent to follow skills from other repositories. Each command below asks which skills to install; pick the ones named.
+
+### [mattpocock/skills](https://github.com/mattpocock/skills)
+
+`skill-craft` uses `writing-for-agents`.
+
+```bash
+npx skills add mattpocock/skills
+```
+
+### [obra/superpowers](https://github.com/obra/superpowers)
+
+`skill-craft` uses `writing-skills`. 
+
+`implement-with-subagents` uses `writing-plans` and `subagent-driven-development`. 
+
+`task-brief` is a script inside `subagent-driven-development`, not a separate skill.
+
+If you installed Superpowers as a plugin, you already have these skills.
+
+Either way use this command.
+
+```bash
+npx skills add obra/superpowers
 ```
