@@ -1,5 +1,5 @@
 ---
-name: compose-dev
+name: troubleshooting-docker-compose
 description: >-
   Docker Compose dev: use when bind mounts block rm or git worktree remove,
   published ports hang, or DNS fails with EAI_AGAIN.

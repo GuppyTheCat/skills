@@ -10,18 +10,12 @@ Personal agent skills.
 - **node-defaults** — Node defaults. Use when new-project picks Node or TypeScript, or when the user asks to align a repo to those defaults.
 - **python-defaults** — Python defaults. Use when new-project picks Python, or when the user asks to align a repo to those defaults.
 - **docker** — Docker and Compose: use when writing or reviewing a Dockerfile, compose file or .dockerignore, or adding Docker to a project.
-- **compose-dev** — Docker Compose dev: use when bind mounts block rm or git worktree remove, published ports hang, or DNS fails with EAI_AGAIN.
 - **telegram-bots** — Telegram bots. Use when creating a Telegram bot or a grammY bot.
 
 ### Python
 
 - **python-code** — Python code: use when writing or editing Python modules or imports, or running tests, lint or dependency commands in a uv project.
 - **python-tests** — Python tests: use when writing or editing pytest tests, conftest.py, fixtures, test mocks or parametrize cases, or configuring pytest and coverage.
-
-### Nuxt and Vitest
-
-- **nuxt-4** — Nuxt 4 / Nitro 2: use when hooks clash with h3 v2, useFetch ignores plugins, test tsc drops files or h3, .nuxt EACCES, or useRuntimeConfig is stale.
-- **vitest-postgres** — Vitest 5 shared Postgres: use when DB tests race or fail under vi.mock('pg'), or frontend/unit projects run Postgres setupFiles or globalSetup.
 
 ### Writing
 
@@ -32,6 +26,14 @@ Personal agent skills.
 
 - **implement-with-subagents** — Implement a plan with subagents. Use when the user says implement with subagents, parallel or concurrent subagents, same model, inherit model, inherited model, names a model for subagents, or runs /implement-with-subagents.
 - **screenshot** — Screenshots of web pages and app screens. Use when capturing a page as a PNG for a report, a review or a visual check, or comparing a UI with a reference.
+
+### Troubleshooting
+
+Known traps and their fixes. Names start with `troubleshooting-`.
+
+- **troubleshooting-docker-compose** — Docker Compose dev: use when bind mounts block rm or git worktree remove, published ports hang, or DNS fails with EAI_AGAIN.
+- **troubleshooting-nuxt-4** — Nuxt 4 / Nitro 2: use when hooks clash with h3 v2, useFetch ignores plugins, test tsc drops files or h3, .nuxt EACCES, or useRuntimeConfig is stale.
+- **troubleshooting-vitest-postgres** — Vitest 5 shared Postgres: use when DB tests race or fail under vi.mock('pg'), or frontend/unit projects run Postgres setupFiles or globalSetup.
 
 ## Install
 

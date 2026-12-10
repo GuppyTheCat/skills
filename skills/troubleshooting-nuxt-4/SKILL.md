@@ -1,5 +1,5 @@
 ---
-name: nuxt-4
+name: troubleshooting-nuxt-4
 description: >-
   Nuxt 4 / Nitro 2: use when hooks clash with h3 v2, useFetch ignores plugins,
   test tsc drops files or h3, .nuxt EACCES, or useRuntimeConfig is stale.

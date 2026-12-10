@@ -1,5 +1,5 @@
 ---
-name: vitest-postgres
+name: troubleshooting-vitest-postgres
 description: >-
   Vitest 5 shared Postgres: use when DB tests race or fail under vi.mock('pg'),
   or frontend/unit projects run Postgres setupFiles or globalSetup.

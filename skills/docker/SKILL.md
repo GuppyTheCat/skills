@@ -62,7 +62,7 @@ Give every `${VAR:?}` variable a working, non-secret dev value, so both stacks s
 - Bind-mount the code at `.:/app` and keep the dependency directory in a named volume, so host and container never share native builds.
 - `deps` is a one-shot service that installs dependencies into that volume and exits; the runtime file gives its command. It is the only service that installs into the volume, because the volume is seeded from the image only once and parallel installs into one volume race. `migrate` and the app depend on it with `service_completed_successfully`.
 - Leave out `restart`, so a crash stays visible.
-- Root-owned files on the host from the dev containers are handled by `compose-dev`.
+- Root-owned files on the host from the dev containers are handled by `troubleshooting-docker-compose`.
 
 ## Built stack (`compose.yml`)
 
