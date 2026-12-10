@@ -32,9 +32,7 @@ Done when `pnpm install` succeeds and the TypeScript build succeeds.
 
 ## Docker
 
-Add or update a Dockerfile and a Compose file that run this application. Follow https://docs.docker.com/guides/nodejs/ for the file shape. That guide shows npm. Use pnpm in the image.
-
-Done when `docker compose up` starts the application.
+Follow the `docker` skill. Done when its done-when check passes.
 
 ## Align
 

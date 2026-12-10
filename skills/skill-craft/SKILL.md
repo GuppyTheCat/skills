@@ -30,8 +30,8 @@ Omit setup cross-references that do not belong to the skill's job (for example, 
 
 State the exact field, command, or path rule an agent needs on first read. A compressed hint forces guessing and wrong fixes.
 
-- **Before (riddle):** `Hook gets h3 1 statusCode. Copy generated tsconfig and override alias. Recreate volume when init script changes.`
-- **After (actionable):** Name the exact runtime fields (`event.node.res.statusCode` vs `event.res.status`), state where the copied file must live so relative `paths` stay valid, lead with non-destructive fixes (`CREATE DATABASE` via `psql`) before warning that recreating a volume wipes all data, and include recovery commands when a prerequisite is down (cleaning root-owned bind mounts with a one-shot container when the dev container is stopped).
+- **Before (riddle):** `Hook gets h3 1 statusCode. Copy generated tsconfig and override alias. Clean root-owned files with a container.`
+- **After (actionable):** Name the exact runtime fields (`event.node.res.statusCode` vs `event.res.status`), state where the copied file must live so relative `paths` stay valid, lead with the non-destructive fix (`chown` through `docker compose exec`) before the destructive one, and include recovery commands when a prerequisite is down (cleaning root-owned bind mounts with a one-shot container when the dev container is stopped).
 
 ## Structure, jargon, and forward references
 

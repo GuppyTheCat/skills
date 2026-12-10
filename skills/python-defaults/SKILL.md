@@ -29,9 +29,7 @@ Done when `uv sync`, `uv run ty check`, `uv run ruff check`, `uv run ruff format
 
 ## Docker
 
-Add or update a Dockerfile and a Compose file that run this application. Follow https://docs.docker.com/compose/gettingstarted/ for the file shape. That guide shows pip. Use uv in the image.
-
-Done when `docker compose up` starts the application.
+Follow the `docker` skill. Done when its done-when check passes.
 
 ## Align
 

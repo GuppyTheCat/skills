@@ -47,19 +47,19 @@ Done when the caller's sections are done, or there is no caller.
 
 ## Environment
 
-Add or update `.env.example` so it lists every environment variable the code reads, each with an empty or safe sample value. When the code reads none, add no file.
+Add or update `.env.example` so it lists every environment variable the code reads, each with an empty or safe sample value. When Docker is yes, it also carries `COMPOSE_FILE` as the `docker` skill describes. When the code reads none and Docker is no, add no file.
 
-Done when every environment variable the code reads appears in `.env.example`.
+Done when every environment variable the code reads appears in `.env.example`, plus `COMPOSE_FILE` when Docker is yes.
 
 ## Docker
 
-- **Yes.** Run **Docker** in the runtime skill. For another runtime, follow the official Docker guide for that language at https://docs.docker.com/guides/. When `.env.example` exists, the Compose service reads its variables from `.env`.
+- **Yes.** Every runtime follows the `docker` skill, through **Docker** in the runtime skill. Another runtime also follows the official Docker guide for that language at https://docs.docker.com/guides/.
 - **No.** Add no Docker files.
 
 Done when the Docker files match the answer.
 
 ## README
 
-Write `README.md`: what the project is, then the install, run and check commands, and each variable in `.env.example` with one line on what it sets. When Docker is yes, add the Compose command.
+Write `README.md`: what the project is, then the install, run and check commands, and each variable in `.env.example` with one line on what it sets. When Docker is yes, say to copy `.env.example` to `.env`, then run `docker compose up`.
 
 Done when every command in the README runs as written and every variable in `.env.example` is described.
