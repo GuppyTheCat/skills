@@ -10,6 +10,7 @@ Personal agent skills.
 - **node-defaults** — Node defaults. Use when new-project picks Node or TypeScript, or when the user asks to align a repo to those defaults.
 - **python-defaults** — Python defaults. Use when new-project picks Python, or when the user asks to align a repo to those defaults.
 - **docker** — Docker and Compose: use when writing or reviewing a Dockerfile, compose file or .dockerignore, or adding Docker to a project.
+- **just** — Justfiles: use when writing, editing, or reviewing a justfile.
 - **telegram-bots** — Telegram bots. Use when creating a Telegram bot or a grammY bot.
 
 ### Python

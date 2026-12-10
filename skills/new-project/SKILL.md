@@ -58,8 +58,14 @@ Done when every environment variable the code reads appears in `.env.example`, p
 
 Done when the Docker files match the answer.
 
+## Justfile
+
+Follow the `just` skill and write one justfile for this project: the standard recipes for the stack you just created, plus `dev` and `stop` when Docker is yes.
+
+Done when the `just` skill's done-when criteria pass.
+
 ## README
 
-Write `README.md`: what the project is, then the install, run and check commands, and each variable in `.env.example` with one line on what it sets. When Docker is yes, say to copy `.env.example` to `.env`, then run `docker compose up`.
+Write `README.md`: what the project is, then the install, run and check commands as `just` recipes, and each variable in `.env.example` with one line on what it sets. When Docker is yes, say to copy `.env.example` to `.env`, then run `just dev`.
 
 Done when every command in the README runs as written and every variable in `.env.example` is described.
