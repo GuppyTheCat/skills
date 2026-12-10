@@ -20,6 +20,7 @@ Personal agent skills.
 
 ### Writing
 
+- **git-commits** — Commit messages: use when writing, amending or reviewing a commit message, unless the repo documents its own convention.
 - **russian-prose** — Natural Russian prose. Use when writing, editing or reviewing any Russian text in any repository: notes, replies, README, commits, PRs.
 - **skill-craft** — Skill authoring: use when writing a SKILL.md, fixing trigger misses or bad skill guidance, trimming skill descriptions, or validating a skills repo.
 
