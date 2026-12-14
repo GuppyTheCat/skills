@@ -22,7 +22,7 @@ asyncio_default_fixture_loop_scope = "function"
 Add them with `uv add --dev`:
 
 - Always: `pytest`, `pytest-random-order`, `coverage`.
-- Code that calls HTTP through `requests`: `responses`, and `pytest-env` when tests need fixed environment variables from config.
+- Code that calls HTTP through `requests`: `responses`.
 - Async code: `pytest-asyncio`, and `aioresponses` when it calls HTTP through `aiohttp`.
 
 ## Composition root smoke test

@@ -24,6 +24,7 @@ Look each item up while applying it. Record the result in the project.
 - **ty.** The type checker, as a dev dependency. Follow https://docs.astral.sh/ty/installation/ for adding it to the project (`uv add --dev ty`). Check with `uv run ty check`.
 - **Ruff.** Lint and format, as a dev dependency. Follow https://docs.astral.sh/ruff/installation/ for adding it to the project (`uv add --dev ruff`). Check with `uv run ruff check` and format with `uv run ruff format`.
 - **pytest.** Tests and coverage, as dev dependencies. Follow the configuration reference in `python-tests` for the `pyproject.toml` blocks and the dev dependency list. Add one test so the suite is not empty: pytest fails when it collects no tests.
+- When the project gains the settings loader in `python-code`, add `pydantic-settings` and follow **Settings** there.
 
 Done when `uv sync`, `uv run ty check`, `uv run ruff check`, `uv run ruff format --check` and `uv run pytest` succeed.
 

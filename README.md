@@ -15,7 +15,7 @@ Personal agent skills.
 
 ### Python
 
-- **python-code** — Python code: use when writing or editing Python modules or imports, or running tests, lint or dependency commands in a uv project.
+- **python-code** — Python code: use when writing or editing Python modules, imports, or settings from the environment or a .env file, or running tests, lint or dependency commands in a uv project.
 - **python-tests** — Python tests: use when writing or editing pytest tests, conftest.py, fixtures, test mocks or parametrize cases, or configuring pytest and coverage.
 
 ### Writing

@@ -54,7 +54,7 @@ monkeypatch.setattr(service.port, "fetch_items", stub)
 
 ## Environment variables
 
-Set the environment variables an entry point, handler or worker reads with `monkeypatch.setenv`. pytest restores them after the test.
+Set the environment variables an entry point, handler or worker reads with `monkeypatch.setenv`. pytest restores them after the test. Call the settings loader with `env_file=None`, which skips the project `.env`.
 
 ## Databases
 
