@@ -24,7 +24,7 @@ Strip each required `str`. An empty result fails validation. A field with a defa
 
 A second prefix is a second class. The loader builds every class with the same file.
 
-Add `pydantic-settings` with `uv add pydantic-settings` the first time this loader appears.
+Add `pydantic-settings` with `uv add --bounds major pydantic-settings` the first time this loader appears.
 
 ```python
 from pathlib import Path
@@ -111,7 +111,8 @@ Run uv from the directory that holds the project's `pyproject.toml`. A repositor
 
 ### Dependencies
 
-- Add a runtime dependency with `uv add <package>` and a dev dependency with `uv add --dev <package>`.
-- After editing version constraints in `pyproject.toml` by hand, run `uv lock`.
+- Add a runtime dependency with `uv add --bounds major <package>`.
+- Add a dev dependency with `uv add --dev --bounds major <package>`.
+- Remove a direct dependency with `uv remove <package>`.
 - Commit `pyproject.toml` and `uv.lock` together whenever dependencies change.
 - When a project has a `pyproject.toml` but no `uv.lock`, run `uv lock` the first time you need the environment, and commit the new lockfile with your change.

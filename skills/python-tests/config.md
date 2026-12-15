@@ -19,7 +19,7 @@ asyncio_default_fixture_loop_scope = "function"
 
 ## Dev dependencies
 
-Add them with `uv add --dev`:
+Add them with `uv add --dev --bounds major`:
 
 - Always: `pytest`, `pytest-random-order`, `coverage`.
 - Code that calls HTTP through `requests`: `responses`.
