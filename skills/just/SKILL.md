@@ -6,7 +6,7 @@ description: >-
 
 # Just
 
-Conventions for a project's justfile. A person runs the recipes; agents keep running uv, pnpm and Compose directly, as `python-code`, `node-defaults` and `docker` say. `just --help` is the syntax reference. Run `just --list` only to check a justfile you are writing.
+Conventions for a project's justfile. A person runs the recipes; agents keep running uv, pnpm and Compose directly, as `uv`, `pnpm` and `docker` say. `just --help` is the syntax reference. Run `just --list` only to check a justfile you are writing.
 
 ## When it applies
 
@@ -34,7 +34,7 @@ Writing, editing or reviewing a justfile. When a task touches a justfile only in
 
 ### Python
 
-The commands match `python-code`, and `typecheck` matches `python-defaults`:
+The commands match `uv` and `ruff`, and `typecheck` matches `python-defaults`:
 
 ```just
 default:
@@ -63,7 +63,7 @@ test *args:
     uv run pytest "$@"
 ```
 
-`lint-fix` never adds `--exit-zero`, so remaining errors still fail it.
+Lint and format follow `ruff`.
 
 ### Node
 

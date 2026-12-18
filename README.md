@@ -13,9 +13,18 @@ Personal agent skills.
 - **just** — Justfiles: use when writing, editing, or reviewing a justfile.
 - **telegram-bots** — Telegram bots. Use when creating a Telegram bot or a grammY bot.
 
+### Tools
+
+- **uv** — uv. Use when the project's package manager is uv, or when adding, locking, syncing, or running commands with uv.
+- **pnpm** — pnpm. Use when the project's package manager is pnpm, or when installing, adding, or locking dependencies with pnpm.
+- **npm** — npm. Use when the project's package manager is npm, or when an npm install script needs approval.
+- **ruff** — Ruff. Use when linting or formatting a Python project with ruff.
+- **eslint** — ESLint. Use when setting up ESLint, or when ESLint and Prettier would both format.
+- **prettier** — Prettier. Use when setting up Prettier or formatting with it.
+
 ### Python
 
-- **python-code** — Python code: use when writing or editing Python modules, imports, or settings from the environment or a .env file, or running tests, lint or dependency commands in a uv project.
+- **python-code** — Python code: use when writing or editing Python modules, imports, or settings from the environment or a .env file, or running tests in a uv project.
 - **python-tests** — Python tests: use when writing or editing pytest tests, conftest.py, fixtures, test mocks or parametrize cases, or configuring pytest and coverage.
 
 ### Writing

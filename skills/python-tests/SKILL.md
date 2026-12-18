@@ -8,7 +8,7 @@ description: >-
 
 # Python tests
 
-Conventions for pytest suites. Run tests through uv as described in `python-code`.
+Conventions for pytest suites. Run tests through `uv`.
 
 ## Precedence
 

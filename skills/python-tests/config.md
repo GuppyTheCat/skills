@@ -19,7 +19,7 @@ asyncio_default_fixture_loop_scope = "function"
 
 ## Dev dependencies
 
-Add them with `uv add --dev --bounds major`:
+Add them through `uv`, as dev dependencies:
 
 - Always: `pytest`, `pytest-random-order`, `coverage`.
 - Code that calls HTTP through `requests`: `responses`.
@@ -40,6 +40,8 @@ def test_build_container() -> None:
 Do not test each registration. The fixture graphs in `conftest.py` exercise the wiring.
 
 ## Coverage
+
+Run coverage through `uv`:
 
 ```bash
 uv run coverage run -m pytest -vv

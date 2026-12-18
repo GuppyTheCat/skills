@@ -2,13 +2,13 @@
 name: python-code
 description: >-
   Python code: use when writing or editing Python modules, imports, or
-  settings from the environment or a .env file, or running tests, lint or
-  dependency commands in a uv project.
+  settings from the environment or a .env file, or running tests in a uv
+  project.
 ---
 
 # Python code
 
-Conventions for Python modules and the uv workflow around them. Tests have their own conventions in `python-tests`.
+Conventions for Python modules. Tests have their own conventions in `python-tests`.
 
 ## Precedence
 
@@ -99,20 +99,8 @@ def handle(user: "User") -> None:
 
 ## uv
 
-### Working directory
+Follow `uv`.
 
-Run uv from the directory that holds the project's `pyproject.toml`. A repository can hold several uv projects with no shared workspace, each with its own `pyproject.toml` and `uv.lock`; running uv from the repository root then uses the wrong environment or none.
+## Ruff
 
-### Environment and tools
-
-- Set up or refresh the environment with `uv sync --all-groups`. It installs the runtime dependencies and every dependency group, dev included.
-- Run every tool through `uv run` so it uses the project's locked environment: `uv run pytest`, `uv run coverage run -m pytest`, `uv run ruff check`.
-- Lint with `uv run ruff check` and format with `uv run ruff format`. Check formatting without writing files with `uv run ruff format --check`. Do not add `--exit-zero`: it hides the findings the command exists to report.
-
-### Dependencies
-
-- Add a runtime dependency with `uv add --bounds major <package>`.
-- Add a dev dependency with `uv add --dev --bounds major <package>`.
-- Remove a direct dependency with `uv remove <package>`.
-- Commit `pyproject.toml` and `uv.lock` together whenever dependencies change.
-- When a project has a `pyproject.toml` but no `uv.lock`, run `uv lock` the first time you need the environment, and commit the new lockfile with your change.
+Follow `ruff`.
