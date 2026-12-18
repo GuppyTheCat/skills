@@ -34,7 +34,7 @@ Writing, editing or reviewing a justfile. When a task touches a justfile only in
 
 ### Python
 
-The commands match `uv` and `ruff`, and `typecheck` matches `python-defaults`:
+The commands match `uv`, `ruff`, and `ty`:
 
 ```just
 default:
@@ -63,7 +63,7 @@ test *args:
     uv run pytest "$@"
 ```
 
-Lint and format follow `ruff`.
+Lint and format follow `ruff`. Typecheck follows `ty`.
 
 ### Node
 
