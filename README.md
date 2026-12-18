@@ -69,7 +69,7 @@ npx skills add mattpocock/skills
 
 `skill-craft` uses `writing-skills`. 
 
-`implement-with-subagents` uses `writing-plans` and `subagent-driven-development`. 
+`implement-with-subagents` uses `subagent-driven-development`. 
 
 `task-brief` is a script inside `subagent-driven-development`, not a separate skill.
 

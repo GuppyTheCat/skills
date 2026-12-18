@@ -9,11 +9,13 @@ description: >-
 
 # Implement with subagents
 
-Read and follow the `subagent-driven-development` skill for the plan the user attached or named. That skill owns task briefs, reviews, the progress ledger, and commits.
+Read and follow the `subagent-driven-development` skill for the plan the user attached or named. That skill owns reviews, the progress ledger, and commits. The Plan section says how each task brief is produced.
 
-## Plan shape
+## Plan
 
-The plan uses `### Task N:` headings, the shape `writing-plans` and `task-brief` share. When `task-brief` finds no `Task N` heading, rewrite the plan into that shape before the first dispatch.
+Implement the plan the user attached or named, in the shape they gave it. A checklist, numbered sections, prose steps, and `Task N` headings are all ready to dispatch. Start implementation from that plan. Producing another plan is a separate request.
+
+When the plan has `Task N` headings, `task-brief` extracts each task. For every other shape, this section replaces `task-brief`: write one brief per chunk the plan already uses — a section, a checklist item, or a step group — in plan order, and leave the plan file unchanged. Number those briefs from 1. Later sections call them Task 1, Task 2, and so on.
 
 A locked example and a prose rule that disagree stop the run. Ask which one governs.
 
