@@ -18,7 +18,7 @@ Personal agent skills.
 - **uv** — uv. Use when the project's package manager is uv, or when adding, locking, syncing, or running commands with uv.
 - **pnpm** — pnpm. Use when the project's package manager is pnpm, or when installing, adding, or locking dependencies with pnpm.
 - **npm** — npm. Use when the project's package manager is npm, or when an npm install script needs approval.
-- **ruff** — Ruff. Use when linting or formatting a Python project with ruff.
+- **ruff** — Ruff. Use when linting, formatting, or configuring lint rules in a Python project with ruff.
 - **ty** — ty. Use when type-checking a Python project with ty.
 - **eslint** — ESLint. Use when setting up ESLint, or when ESLint and Prettier would both format.
 - **prettier** — Prettier. Use when setting up Prettier or formatting with it.
